@@ -1,0 +1,1 @@
+RAG (Retrieval-Augmented Generation) combines dense retrieval with LLM synthesis for knowledge-grounded answers

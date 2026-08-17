@@ -1,0 +1,1 @@
+Test note: This is a sample note to verify the capture system works

@@ -1,0 +1,1 @@
+Semantic similarity using embeddings enables discovering relationships between notes without manual tagging
